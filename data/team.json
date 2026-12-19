@@ -1,0 +1,10 @@
+[
+ {"name":"Rev. Roy Mathew","role":"Founder & President","photo":"images/founder-roy-mathew.jpg","expert":true},
+ {"name":"Asha","role":"Designation","photo":"images/team-01.jpg","expert":true},
+ {"name":"Team Member","role":"Designation","photo":"images/team-02.jpg","expert":true},
+ {"name":"Team Member","role":"Designation","photo":"images/team-03.jpg","expert":true},
+ {"name":"Team Member","role":"Instructor","photo":"images/team-04.jpg"},
+ {"name":"Team Member","role":"Instructor","photo":"images/team-05.jpg"},
+ {"name":"Team Member","role":"Instructor","photo":"images/team-06.jpg"},
+ {"name":"Team Member","role":"Instructor","photo":"images/team-07.jpg"}
+]
